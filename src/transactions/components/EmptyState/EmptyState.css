@@ -1,0 +1,22 @@
+@reference "../../../index.css";
+
+.empty-state {
+  @apply flex flex-col items-center justify-center py-20 gap-3 text-gray-500;
+}
+
+.empty-state-icon {
+  @apply text-5xl opacity-30;
+}
+
+.empty-state-title {
+  @apply text-base font-medium text-gray-600;
+}
+
+.empty-state-subtitle {
+  @apply text-sm text-gray-400;
+}
+
+.empty-state-clear-btn {
+  @apply mt-2 px-4 py-1.5 rounded-lg border border-gray-300 text-gray-600 text-sm
+         hover:bg-gray-100 active:bg-gray-200 transition-colors cursor-pointer;
+}

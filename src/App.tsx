@@ -1,9 +1,13 @@
+import { ErrorBoundary } from './transactions/components/ErrorBoundary/ErrorBoundary'
+import { TransactionDashboard } from './transactions/components/TransactionDashboard/TransactionDashboard'
+import './App.css'
+
 function App() {
   return (
-    <div className="min-h-screen bg-gray-50">
-      <h1 className="text-3xl font-bold text-center pt-10">
-        Desafío Técnico
-      </h1>
+    <div className="app-root">
+      <ErrorBoundary>
+        <TransactionDashboard />
+      </ErrorBoundary>
     </div>
   )
 }

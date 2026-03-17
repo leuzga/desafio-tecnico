@@ -1,0 +1,73 @@
+@reference "../../../index.css";
+
+.transaction-row {
+  @apply border-b border-gray-100 transition-colors hover:bg-blue-50/40;
+}
+
+.transaction-row:nth-child(odd) {
+  @apply bg-white;
+}
+
+.transaction-row:nth-child(even) {
+  @apply bg-gray-50/70;
+}
+
+.transaction-row--failed {
+  @apply bg-red-50/60 opacity-80;
+}
+
+.transaction-row--failed:nth-child(even) {
+  @apply bg-red-50/60;
+}
+
+.transaction-cell {
+  @apply px-4 py-3 text-sm text-gray-700 align-middle;
+}
+
+.transaction-cell--description {
+  @apply font-medium text-gray-900 max-w-xs;
+}
+
+.transaction-cell--amount {
+  @apply text-right;
+}
+
+.transaction-description-text {
+  @apply truncate block max-w-50;
+}
+
+.transaction-amount {
+  @apply font-mono tabular-nums font-medium;
+}
+
+.transaction-amount--credit {
+  @apply text-emerald-600;
+}
+
+.transaction-amount--debit {
+  @apply text-red-500;
+}
+
+.transaction-badge {
+  @apply inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium;
+}
+
+.transaction-badge--credit {
+  @apply bg-emerald-100 text-emerald-800;
+}
+
+.transaction-badge--debit {
+  @apply bg-red-100 text-red-700;
+}
+
+.transaction-badge--completed {
+  @apply bg-emerald-100 text-emerald-700;
+}
+
+.transaction-badge--pending {
+  @apply bg-amber-100 text-amber-700;
+}
+
+.transaction-badge--failed {
+  @apply bg-red-100 text-red-700;
+}

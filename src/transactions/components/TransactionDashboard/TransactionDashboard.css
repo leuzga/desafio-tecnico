@@ -1,0 +1,23 @@
+@reference "../../../index.css";
+
+.dashboard {
+  @apply max-w-7xl mx-auto px-4 py-8 flex flex-col gap-6;
+}
+
+.dashboard-header {
+  @apply flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3;
+}
+
+.dashboard-title {
+  @apply text-2xl font-bold text-gray-900;
+}
+
+.dashboard-export-btn {
+  @apply px-4 py-2 rounded-lg bg-blue-600 text-white text-sm font-medium
+         hover:bg-blue-700 active:bg-blue-800 transition-colors
+         disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer;
+}
+
+.dashboard-table-area {
+  @apply flex flex-col;
+}

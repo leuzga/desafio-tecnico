@@ -1,0 +1,22 @@
+@reference "../../../index.css";
+
+.error-boundary {
+  @apply flex flex-col items-center justify-center min-h-screen gap-4 px-6;
+}
+
+.error-boundary-icon {
+  @apply text-6xl;
+}
+
+.error-boundary-title {
+  @apply text-xl font-semibold text-gray-800;
+}
+
+.error-boundary-subtitle {
+  @apply text-sm text-gray-500;
+}
+
+.error-boundary-reload-btn {
+  @apply mt-2 px-6 py-2 rounded-lg bg-blue-600 text-white text-sm font-medium
+         hover:bg-blue-700 active:bg-blue-800 transition-colors cursor-pointer;
+}

@@ -1,0 +1,26 @@
+@reference "../../../index.css";
+
+.error-state {
+  @apply flex flex-col items-center justify-center py-20 gap-4;
+}
+
+.error-state-icon {
+  @apply text-5xl;
+}
+
+.error-state-message {
+  @apply text-base font-medium text-red-600;
+}
+
+.error-state-detail {
+  @apply text-sm text-gray-400;
+}
+
+.error-state-retry-btn {
+  @apply px-5 py-2 rounded-lg border border-red-300 text-red-600 text-sm font-medium
+         hover:bg-red-50 active:bg-red-100 transition-colors cursor-pointer;
+}
+
+.error-state-max-retries {
+  @apply text-sm text-gray-500 text-center max-w-xs;
+}

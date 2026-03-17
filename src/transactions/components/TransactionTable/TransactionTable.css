@@ -1,0 +1,32 @@
+@reference "../../../index.css";
+
+.transaction-table-wrapper {
+  @apply overflow-x-auto rounded-xl border border-gray-200 bg-white;
+}
+
+.transaction-table {
+  @apply w-full text-sm border-collapse;
+}
+
+.transaction-table-head {
+  @apply bg-gray-50;
+}
+
+.transaction-th {
+  @apply px-4 py-3 text-left text-xs font-semibold text-gray-500
+         uppercase tracking-wider border-b border-gray-200 whitespace-nowrap;
+}
+
+.transaction-th--sortable {
+  @apply cursor-pointer select-none hover:text-gray-700 hover:bg-gray-100
+         transition-colors focus-visible:outline-2 focus-visible:outline-blue-500
+         focus-visible:-outline-offset-2;
+}
+
+.transaction-th--amount {
+  @apply text-right;
+}
+
+.transaction-sort-icon {
+  @apply inline-block ml-1 text-gray-400;
+}

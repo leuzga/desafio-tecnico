@@ -1,0 +1,44 @@
+@reference "../../../index.css";
+
+.filters-container {
+  @apply bg-white border border-gray-200 rounded-xl p-4;
+}
+
+.filters-grid {
+  @apply grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3;
+}
+
+.filter-group {
+  @apply flex flex-col gap-1;
+}
+
+.filter-label {
+  @apply text-xs font-semibold text-gray-500 uppercase tracking-wide;
+}
+
+.filter-input {
+  @apply w-full rounded-lg border border-gray-300 px-3 py-2 text-sm bg-white
+         focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500
+         transition-colors;
+}
+
+.filter-input::placeholder {
+  @apply text-gray-400;
+}
+
+.filter-input--invalid {
+  @apply border-red-400 focus:ring-red-400 focus:border-red-400 bg-red-50/50;
+}
+
+.filter-error {
+  @apply text-xs text-red-500 mt-0.5;
+}
+
+.filters-footer {
+  @apply flex justify-end mt-3;
+}
+
+.filters-clear-btn {
+  @apply text-sm text-blue-600 hover:text-blue-800 hover:underline
+         transition-colors cursor-pointer;
+}
